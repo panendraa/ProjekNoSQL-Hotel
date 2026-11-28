@@ -1,4 +1,3 @@
-// skrip/02_seed.js
 const dbHotel = db.getSiblingDB("booking_hotel");
 
 print("=== 1. MENGOSONGKAN KOLEKSI DENGAN deleteMany() ===");
